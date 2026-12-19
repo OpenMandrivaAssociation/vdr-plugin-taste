@@ -4,7 +4,7 @@
 Summary:	VDR plugin: Lock unwanted shows by keywords
 Name:		vdr-plugin-%plugin
 Version:	0.0.2d
-Release:	1.%snapshot.7
+Release:	1.%snapshot.8
 Group:		Video
 License:	GPL
 URL:		https://linux.kompiliert.net/index.php?view=taste
@@ -24,8 +24,8 @@ of time, or simply zap again.
 
 %prep
 %setup -q -n %plugin
-%patch0 -p1
-%patch1 -p1
+%patch 0 -p1
+%patch 1 -p1
 %vdr_plugin_prep
 
 %build
